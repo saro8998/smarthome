@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>
+    // Send visitors on the new domain to the selected redesign.
+    if (location.hostname === "aussiesmarthome.com.au" || location.hostname === "www.aussiesmarthome.com.au") {
+      location.replace("./redesign/" + location.search + location.hash);
+    }
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SmartHome Cairns | Smart Home Installation</title>
