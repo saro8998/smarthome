@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-AU">
+<html lang="en-AU" class="minimal-preview">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -44,6 +44,67 @@
 @media (prefers-reduced-motion: reduce) { .demo-attention .demo-play-disc::after { animation: none; } }
 .solution .video-error:not([hidden]) { color: #783c26; margin-top: 8px; font-size: .875rem; }
 .solutions-demo-note { font-size: .875rem; margin-top: 22px; }
+</style>
+<script>if (new URLSearchParams(location.search).get('style') === 'classic') document.documentElement.classList.remove('minimal-preview');</script>
+<style id="minimal-style-preview">
+/* Reversible visual-only trial. ?style=classic restores the original look. */
+html.minimal-preview #main-nav > a[href="#solutions"] { display: none; }
+html.minimal-preview .hero-location, html.minimal-preview .connection-point,
+html.minimal-preview .visual-kicker, html.minimal-preview .promise-strip p > span,
+html.minimal-preview .solution-category > span { display: none; }
+html.minimal-preview .home-visual,
+html.minimal-preview .approach-photo,
+html.minimal-preview .approach-photo > img { border-radius: 14px; }
+html.minimal-preview .approach-detail-photo { transform: none; box-shadow: 0 5px 20px #14291e17; }
+html.minimal-preview .hero h1 { font-size: clamp(50px, 5.7vw, 81px); line-height: 1.05; letter-spacing: -.055em; margin: 19px 0 21px; }
+html.minimal-preview .hero-description { max-width: 400px; line-height: 1.7; }
+html.minimal-preview .hero-actions { margin-top: 25px; }
+html.minimal-preview .hero .eyebrow,
+html.minimal-preview .section-heading .eyebrow,
+html.minimal-preview .approach-copy .eyebrow,
+html.minimal-preview .process-intro .eyebrow,
+html.minimal-preview .faq-section .eyebrow,
+html.minimal-preview .contact-copy .eyebrow { letter-spacing: .09em; font-weight: 550; margin-bottom: 12px; }
+html.minimal-preview .section-heading { margin-bottom: 28px; gap: 28px; }
+html.minimal-preview .section-heading h2,
+html.minimal-preview .approach-copy h2,
+html.minimal-preview .faq-section h2,
+html.minimal-preview .contact-copy h2 { font-size: clamp(35px, 3.8vw, 51px); line-height: 1.12; letter-spacing: -.045em; }
+html.minimal-preview .section-heading > div > p:not(.eyebrow),
+html.minimal-preview .section-heading > p { line-height: 1.65; }
+html.minimal-preview .solutions-grid { gap: 20px; }
+html.minimal-preview .solution { border-color: #dfe1d6; background: #fafaf5; border-radius: 12px; }
+html.minimal-preview .solution:has(.add-feature[aria-pressed=true]) { background: #eff4e8; border-color: #8ca378; }
+html.minimal-preview .solution .solution-category { margin-bottom: 8px; font-size: 9px; letter-spacing: .08em; color: #68795f; }
+html.minimal-preview .solution-body { padding: 19px 21px 15px; }
+html.minimal-preview .solution h3 { font-size: 23px; letter-spacing: -.025em; }
+html.minimal-preview .solution-body > p:not(.solution-category) { margin-top: 8px; }
+html.minimal-preview .solution .add-feature { margin-top: 14px; padding-top: 11px; }
+html.minimal-preview .package .overline { letter-spacing: .08em; margin-bottom: 13px; }
+html.minimal-preview .packages-grid { margin-top: 32px; }
+html.minimal-preview .package.featured { background: #e9efdf; border-color: #a9b99b; }
+html.minimal-preview .scene-panel { box-shadow: 0 5px 18px #0016091a; }
+html.minimal-preview .quote-options { border-radius: 8px; }
+@media (min-width: 761px) {
+  html.minimal-preview .hero { min-height: 0; padding-top: 30px; padding-bottom: 31px; }
+  html.minimal-preview .home-visual { height: clamp(505px, 43vw, 570px); }
+  html.minimal-preview .section { padding-top: 72px; padding-bottom: 64px; }
+  html.minimal-preview .builder-section { padding-top: 64px; padding-bottom: 64px; }
+  html.minimal-preview .approach-section { padding: 64px 0; }
+  html.minimal-preview .contact-section { padding: 70px 0; }
+  html.minimal-preview .process-section { padding-top: 52px; padding-bottom: 58px; }
+  html.minimal-preview .faq-section { padding-top: 62px; padding-bottom: 72px; }
+}
+@media (max-width: 760px) {
+  html.minimal-preview .hero h1 { font-size: clamp(48px, 10.6vw, 70px); margin: 17px 0 18px; }
+  html.minimal-preview .section-heading { gap: 16px; margin-bottom: 23px; }
+  html.minimal-preview .section-heading h2,
+  html.minimal-preview .approach-copy h2,
+  html.minimal-preview .faq-section h2,
+  html.minimal-preview .contact-copy h2 { font-size: clamp(32px, 7.6vw, 43px); }
+  html.minimal-preview .section { padding-top: 50px; padding-bottom: 48px; }
+  html.minimal-preview .solution-body { padding: 18px 18px 14px; }
+}
 </style>
 </head>
 <body>
