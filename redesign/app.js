@@ -131,7 +131,16 @@ const selectedFeatures = new Set();
 let selectedPackage = '';
 try {
   const saved = JSON.parse(localStorage.getItem(planKey) || 'null');
-  if (Array.isArray(saved?.features)) saved.features.filter(item => allowedFeatures.includes(item)).forEach(item => selectedFeatures.add(item));
+  if (Array.isArray(saved?.features)) {
+    const renamedFeatures = new Map([
+      ['Climate control', 'AC control'],
+      ['Security & alerts', 'Door sensors and alarm']
+    ]);
+    saved.features.map(item => {
+      const renamed = renamedFeatures.get(item);
+      return allowedFeatures.includes(renamed) ? renamed : item;
+    }).filter(item => allowedFeatures.includes(item)).forEach(item => selectedFeatures.add(item));
+  }
   if (allowedPackages.includes(saved?.package)) selectedPackage = saved.package;
 } catch { /* Selection still works when local storage is unavailable. */ }
 
