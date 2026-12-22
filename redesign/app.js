@@ -74,6 +74,19 @@ featureVideos.forEach(item => {
   const card = item.closest('.film-card');
   const play = card.querySelector('.video-play');
   const error = card.querySelector('.video-error');
+  if (item.closest('.solution-demo')) {
+    item.controls = false;
+    play.hidden = false;
+    play.addEventListener('click', () => {
+      item.controls = true;
+      play.hidden = true;
+      item.focus({preventScroll: true});
+      playVideo(item);
+    });
+    item.addEventListener('play', () => pauseOtherVideos(item));
+    item.addEventListener('error', () => { error.hidden = false; play.hidden = true; });
+    return;
+  }
   function updatePlay() {
     play.hidden = Boolean(item.error) || (!item.paused && !item.ended);
     const name = item.getAttribute('aria-label').replace(' demonstration', '').toLowerCase();
