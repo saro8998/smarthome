@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en-AU" class="minimal-preview hybrid-preview">
+<html lang="en-AU" >
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4ed">
+  <meta name="theme-color" content="#0c1a27">
   <meta name="description" content="Aussie Smart Home provides smart home installation and automation in Cairns, including lighting, security, air conditioning and garage control. Get a free personalised quote.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://aussiesmarthome.com.au/redesign/">
@@ -11,7 +11,7 @@
   <meta property="og:title" content="Aussie Smart Home | Smart Home Installation Cairns">
   <meta property="og:description" content="Aussie Smart Home provides smart home installation and automation in Cairns, including lighting, security, air conditioning and garage control. Get a free personalised quote.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://aussiesmarthome.com.au/redesign/assets/lighting-poster.jpg">
+  <meta property="og:image" content="https://aussiesmarthome.com.au/redesign/assets/evening.webp">
   <meta property="og:url" content="https://aussiesmarthome.com.au/redesign/">
   <meta property="og:site_name" content="Aussie Smart Home">
   <meta property="og:locale" content="en_AU">
@@ -61,138 +61,18 @@
     }
   ]
 }</script>
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=visual2">
-  <link rel="stylesheet" href="./visual.css?v=visual2">
-  <script src="./app.js?v=inline-demos1" defer></script>
-<style>
-.quote-options { margin: 1.25rem 0; padding: 1rem; border: 1px solid #c8d0bd; border-radius: .7rem; color: #1c382d; }
-.quote-options h4 { margin: 0 0 .55rem; }
-.quote-options summary { cursor: pointer; font-weight: 650; color: #1c382d; }
-.quote-options fieldset { min-width: 0; border: 0; padding: 0; margin: 1rem 0; }
-.quote-options legend { font-weight: 650; margin-bottom: .5rem; }
-.quote-feature-options, .quote-package-options { display: flex; flex-wrap: wrap; gap: .5rem; }
-.quote-feature-options label, .quote-package-options button { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .65rem; border: 1px solid #6f8778; border-radius: .45rem; color: inherit; background: transparent; cursor: pointer; text-align: left; font: inherit; font-size: .875rem; }
-.quote-feature-options input.builder-checkbox { position: static; inset: auto; opacity: 1; width: 1rem; height: 1rem; margin: 0; flex: 0 0 auto; cursor: pointer; accent-color: #254235; }
-.quote-feature-options label:has(input:checked) { border-color: #526c51; background: #e6eedc; }
-.quote-package-options button[aria-pressed="true"] { color: #15261e; background: #c8ddb3; }
-
-.solution .solution-demo video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.solution .solution-demo video[controls] { object-fit: contain; background: #0c1914; }
-.solution .solution-demo .video-play.demo-preview { --disc-size: clamp(54px, 8vw, 76px); position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; transform: none; background: transparent; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none; cursor: pointer; color: #20392e; display: block; }
-.solution .solution-demo .video-play.demo-preview:hover { background: transparent; }
-.solution .solution-demo .video-play[hidden] { display: none; }
-.demo-play-disc { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: var(--disc-size); height: var(--disc-size); border: 2px solid #fff9; border-radius: 50%; background: #f9f9eeeb; display: grid; place-items: center; box-shadow: 0 3px 16px #0006; transition: background .2s ease; }
-.solution .solution-demo .video-play .icon { width: 40%; height: 40%; margin-left: 3px; }
-.demo-preview:hover .demo-play-disc, .demo-preview:focus-visible .demo-play-disc { background: #fff; }
-.demo-play-caption { position: absolute; top: calc(50% + var(--disc-size) / 2 + 9px); left: 50%; transform: translateX(-50%); padding: 5px 10px; border-radius: 20px; font-size: 10px; line-height: 1.3; font-weight: 600; color: #fff; background: #182b22d9; box-shadow: 0 2px 10px #0003; white-space: nowrap; }
-.demo-caption-dot { color: #d5dfbb; margin: 0 2px; }
-.demo-play-disc::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid #fff; pointer-events: none; opacity: 0; }
-.demo-attention .demo-play-disc::after { animation: demo-pulse-ring 2.2s ease-out 2; }
-@keyframes demo-pulse-ring { 0% { transform: scale(1); opacity: .75; } 75%, 100% { transform: scale(1.48); opacity: 0; } }
-.solution .solution-demo .video-play:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
-@media (prefers-reduced-motion: reduce) { .demo-attention .demo-play-disc::after { animation: none; } }
-.solution .video-error:not([hidden]) { color: #783c26; margin-top: 8px; font-size: .875rem; }
-.solutions-demo-note { font-size: .875rem; margin-top: 22px; }
-</style>
-<script>if (new URLSearchParams(location.search).get('style') === 'classic') document.documentElement.classList.remove('minimal-preview');</script>
-<style id="minimal-style-preview">
-/* Retain only the approved headline, spacing and navigation refinements.
-   ?style=classic displays the original layout. */
-html.minimal-preview #main-nav > a[href="#solutions"] { display: none; }
-html.minimal-preview .hero h1 { font-size: clamp(50px, 5.7vw, 81px); margin: 19px 0 21px; }
-html.minimal-preview .hero-actions { margin-top: 25px; }
-html.minimal-preview .hero-location { margin-top: 25px; }
-html.minimal-preview .section-heading { margin-bottom: 28px; }
-html.minimal-preview .section-heading h2,
-html.minimal-preview .approach-copy h2,
-html.minimal-preview .faq-section h2,
-html.minimal-preview .contact-copy h2 { font-size: clamp(35px, 3.8vw, 51px); }
-html.minimal-preview .packages-grid { margin-top: 32px; }
-@media (min-width: 761px) {
-  html.minimal-preview .hero { min-height: 0; padding-top: 30px; padding-bottom: 31px; }
-  html.minimal-preview .home-visual { height: clamp(505px, 43vw, 570px); }
-  html.minimal-preview .section { padding-top: 72px; padding-bottom: 64px; }
-  html.minimal-preview .builder-section { padding-top: 64px; padding-bottom: 64px; }
-  html.minimal-preview .approach-section { padding: 64px 0; }
-  html.minimal-preview .contact-section { padding: 70px 0; }
-  html.minimal-preview .process-section { padding-top: 52px; padding-bottom: 58px; }
-  html.minimal-preview .faq-section { padding-top: 62px; padding-bottom: 72px; }
-}
-@media (max-width: 760px) {
-  html.minimal-preview .hero h1 { font-size: clamp(48px, 10.6vw, 70px); margin: 17px 0 18px; }
-  html.minimal-preview .section-heading { gap: 16px; margin-bottom: 23px; }
-  html.minimal-preview .section-heading h2,
-  html.minimal-preview .approach-copy h2,
-  html.minimal-preview .faq-section h2,
-  html.minimal-preview .contact-copy h2 { font-size: clamp(32px, 7.6vw, 43px); }
-  html.minimal-preview .section { padding-top: 50px; padding-bottom: 48px; }
-}
-</style>
-<style id="hybrid-design">
-/* The warm premium design, with the straightforward flow of the earlier blue concept.
-   Reorder sections rather than rewriting the chosen website copy. */
-html.hybrid-preview .hero{padding-bottom:22px}
-html.hybrid-preview .integrations{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-top:17px;padding-bottom:17px;display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,38px);flex-wrap:wrap;text-align:center}
-html.hybrid-preview .integrations>p:first-child{display:none}
-html.hybrid-preview .integrations .integration-names{margin:0;gap:clamp(16px,3vw,40px)}
-html.hybrid-preview .integrations .compatibility-note{font-size:10px;margin:0;flex:0 0 100%}
-html.hybrid-preview #solutions{padding-top:54px;padding-bottom:56px}
-html.hybrid-preview #packages{border-top:1px solid var(--line);padding-top:50px;padding-bottom:60px}
-html.hybrid-preview .plan-nudge{margin-top:24px}
-html.hybrid-preview .builder-section{padding-top:54px;padding-bottom:54px}
-html.hybrid-preview .builder-option-grid{gap:8px}
-html.hybrid-preview .builder-option{grid-template-columns:82px minmax(0,1fr);min-height:84px;padding:0 32px 0 0;border-radius:9px;gap:12px}
-html.hybrid-preview .builder-option .option-photo{display:block;min-height:84px}
-html.hybrid-preview .builder-option .option-copy{padding:10px 0}
-html.hybrid-preview .builder-option .option-copy small{display:none}
-html.hybrid-preview .builder-option .option-copy strong{font-size:13px;line-height:1.35}
-html.hybrid-preview .builder-option .option-check{top:50%;right:12px;transform:translateY(-50%)}
-html.hybrid-preview .builder-group{margin-bottom:18px}
-html.hybrid-preview .builder-summary #builder-empty{min-height:0}
-html.hybrid-preview .contact-section{padding-top:58px;padding-bottom:60px}
-html.hybrid-preview .hybrid-extras{padding-top:28px;padding-bottom:36px;display:grid;gap:12px}
-html.hybrid-preview .hybrid-more{background:#f8f8f0;border:1px solid var(--line);border-radius:12px;padding:0 20px}
-html.hybrid-preview .hybrid-more>summary{min-height:59px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;font-size:16px;font-weight:600;color:var(--ink)}
-html.hybrid-preview .hybrid-more>summary::-webkit-details-marker{display:none}
-html.hybrid-preview .hybrid-expand{width:28px;height:28px;border:1px solid #c6d1bc;border-radius:50%;display:grid;place-items:center;flex:none;color:#47633d;font-size:20px;font-weight:400}
-html.hybrid-preview .hybrid-expand::before{content:"+"}
-html.hybrid-preview .hybrid-more[open] .hybrid-expand::before{content:"−"}
-html.hybrid-preview .hybrid-more-body{border-top:1px solid var(--line);padding-bottom:20px}
-html.hybrid-preview .hybrid-more-body .approach-section{padding:30px 0;background:transparent}
-html.hybrid-preview .hybrid-more-body .promise-strip{padding:20px 0}
-html.hybrid-preview .hybrid-more-body .process-section,html.hybrid-preview .hybrid-more-body .faq-section{padding:30px 0;gap:24px}
-@media (max-width:760px){
- html.hybrid-preview .integrations{padding-top:14px;padding-bottom:14px;gap:8px}
- html.hybrid-preview .integrations .integration-names{flex-wrap:wrap;justify-content:center;gap:12px 18px}
- html.hybrid-preview .integrations .integration-names span{font-size:clamp(14px,3.4vw,18px)}
- html.hybrid-preview #solutions,html.hybrid-preview #packages,html.hybrid-preview .builder-section,html.hybrid-preview .contact-section{padding-top:42px;padding-bottom:42px}
- html.hybrid-preview .builder-option{grid-template-columns:72px minmax(0,1fr);min-height:80px;padding:0 27px 0 0;gap:10px}
- html.hybrid-preview .builder-option .option-photo{min-height:80px}
- html.hybrid-preview .builder-option .option-copy strong{font-size:12px}
- html.hybrid-preview .builder-option .option-check{right:8px;width:16px;height:16px}
- html.hybrid-preview .hybrid-extras{padding-top:22px;padding-bottom:24px}
- html.hybrid-preview .hybrid-more{padding:0 14px}
- html.hybrid-preview .hybrid-more>summary{font-size:14px;min-height:54px}
-}
-
-/* Compact video previews and clearly actionable plan buttons, hybrid only. */
-html.hybrid-preview #solutions .solution-visual{aspect-ratio:16/9}
-html.hybrid-preview #solutions .solution-body{padding:18px 20px 19px}
-html.hybrid-preview #solutions .solution .solution-category{margin-bottom:8px}
-html.hybrid-preview #solutions .solution h3{margin-bottom:8px}
-html.hybrid-preview #solutions .solution .add-feature{align-self:flex-start;width:auto;max-width:100%;min-height:43px;justify-content:center;gap:10px;border:none;border-radius:9px;padding:10px 15px;margin-top:17px;background:#244b38;color:#fff;font-size:12px;font-weight:650;line-height:1.4;transition:background .2s,box-shadow .2s}
-html.hybrid-preview #solutions .solution .add-feature:hover{background:#326447;box-shadow:0 3px 12px #244b382b}
-html.hybrid-preview #solutions .solution .add-feature .icon{width:17px;height:17px;padding:0;border:0;background:none;color:inherit;flex:none;stroke-width:1.8}
-html.hybrid-preview #solutions .solution .add-feature[aria-pressed=true]{background:#dce9ca;color:#25452e;box-shadow:inset 0 0 0 1px #a4bb90}
-html.hybrid-preview #solutions .solution .add-feature:focus-visible{outline:3px solid #829b63;outline-offset:3px}
-@media(max-width:540px){html.hybrid-preview #solutions .solution-body{padding:18px 20px 20px}html.hybrid-preview #solutions .solution .add-feature{min-height:44px}}
-</style>
+  
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/evening.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/CormorantGaramond_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
 </head>
-<body>
-  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<body id="top">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    
+    
     <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3V10Z"/><path d="M9 20v-7h6v7M9 8c2-1.5 4-1.5 6 0"/></symbol>
     <symbol id="i-light" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M8.5 14.5a6 6 0 1 1 7 0L15 16H9l-.5-1.5Z"/><path d="M12 1v1M3 9H1m22 0h-2M4 3l1 1m15-1-1 1"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
@@ -207,151 +87,205 @@ html.hybrid-preview #solutions .solution .add-feature:focus-visible{outline:3px 
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.4a9 9 0 1 0 11 11.1Z"/></symbol>
     <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m10-14v14M3 9h4M3 15h4m10-6h4m-4 6h4"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 10 7-10 7V5Z"/></symbol>
-  </defs></svg>
-
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a class="wordmark" href="#top" aria-label="Aussie Smart Home home"><span class="brand-icon"><svg class="icon"><use href="#i-home"/></svg></span><span>Aussie<span class="brand-location">SMART HOME</span></span></a>
-      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
-        <a href="#experience">Watch demos</a><a href="#packages">Packages</a><a href="#builder">Build your home</a>
-      </nav>
-      <a class="button button-dark nav-cta" href="#contact">Get a quote <svg class="icon"><use href="#i-diagonal"/></svg></a>
-      <button type="button" class="menu-toggle" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+    
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.8q0-2 2-1l13 7.25q1.6.95 0 1.9L8 20.2q-2 1-2-1z"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3zM8 9V6a4 4 0 1 1 8 0v3"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></symbol>
+<symbol id="i-sunset" viewBox="0 0 24 24"><path d="M2 16h20M5 20h14M6 16a6 6 0 1 1 12 0M12 3v3M4 7l2 2M20 7l-2 2M1 12l1.5.4M23 12l-1.5.4"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-scroll" viewBox="0 0 24 24"><rect x="5" y="1" width="14" height="22" rx="7"/><path d="M12 6v4"/></symbol>
+<symbol id="i-blinds" viewBox="0 0 24 24"><path d="M3 3h18v4H3zm1 4v9h13V7M4 11.5h13M20 7v11"/><circle cx="20" cy="20" r="1"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="m12 12 9 9m-3-3 3-3m-6 0 2-2"/></symbol>
+<symbol id="i-tune" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 18h10m4 0h4"/><circle cx="9" cy="6" r="2.5"/><circle cx="15" cy="18" r="2.5"/></symbol></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header id="header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Aussie Smart Home"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M3 19 22 3l19 16M7 16v23h30V16M14 22q8-7 16 0m-12 4q4-3.6 8 0" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/><circle cx="22" cy="31" r="1.8" fill="currentColor"/></svg><span>Aussie<span>Smart Home</span></span></a>
+    <nav aria-label="Main" id="nav"><a href="#solutions">Solutions</a><a href="#packages">Packages</a><a href="#process">How it works</a><a href="#faq">FAQs</a><button data-plan>Build my smart home</button></nav>
+    <div class="nav-actions">
+      <button class="planBtn" data-plan aria-label="My plan"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>My plan</span><b hidden id="count"></b></button>
+      <button class="pill white" data-quote>Get a quote</button>
+      <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
     </div>
-  </header>
-
-  <main id="main">
-  <section class="hero container" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> SMART LIVING. LOCAL KNOW-HOW.</p>
-        <h1 id="hero-title">A home that<br>knows your<br><em>rhythm.</em></h1>
-        <p class="hero-description">Smart home installation in Cairns. Lighting, comfort and security, connected and set up for you.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#builder">Build my smart home <svg class="icon"><use href="#i-arrow"/></svg></a><a class="text-link" href="#experience"><span class="small-play"><svg class="icon"><use href="#i-play"/></svg></span>See it in action</a></div>
-        <div class="hero-location"><svg class="icon"><use href="#i-pin"/></svg><span>Thoughtfully connected. Right here in Cairns.</span></div>
-      </div>
-      <div class="home-visual" id="home-visual" data-scene="evening">
-        <img class="hero-image" src="./assets/living-room.webp" width="1536" height="1024" alt="A warm, softly lit living room with a smart speaker" fetchpriority="high">
-        <div class="scene-shade"></div>
-        <div class="visual-caption"><span class="visual-kicker">YOUR EVERYDAY, UPGRADED</span><p id="scene-caption">Welcome to your<br>favourite time of day.</p></div>
-        <span class="connection-point point-light" aria-hidden="true"><span></span></span>
-        <span class="connection-point point-speaker" aria-hidden="true"><span></span></span>
-        <div class="scene-panel">
-          <div class="scene-panel-heading"><div><span class="overline">ONE TAP. A DIFFERENT FEEL.</span><h2>Make yourself at home.</h2></div><span class="demo-tag">DEMO</span></div>
-          <div class="scene-switcher" role="group" aria-label="Try a home scene">
-            <button type="button" class="scene-button active" data-scene="evening" aria-pressed="true"><svg class="icon"><use href="#i-sun"/></svg>Evening</button>
-            <button type="button" class="scene-button" data-scene="movie" aria-pressed="false"><svg class="icon"><use href="#i-film"/></svg>Movie night</button>
-            <button type="button" class="scene-button" data-scene="night" aria-pressed="false"><svg class="icon"><use href="#i-moon"/></svg>Good night</button>
-          </div>
-          <div class="scene-readouts" aria-live="polite"><div><svg class="icon"><use href="#i-light"/></svg><span>Lights <strong id="scene-lights">65%</strong></span></div><div><svg class="icon"><use href="#i-climate"/></svg><span>Climate <strong id="scene-temperature">24°</strong></span></div><div><svg class="icon"><use href="#i-shield"/></svg><span>Security <strong id="scene-security">Home</strong></span></div></div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" data-time="evening" aria-labelledby="title">
+    <div class="pictures" aria-hidden="true">
+      <img src="assets/evening.webp" alt="" width="1881" height="836" fetchpriority="high" class="active">
+      <img data-src="assets/morning.webp" alt="" width="1881" height="836">
+      <img data-src="assets/night.webp" alt="" width="1881" height="836">
+    </div>
+    <div class="wrap intro">
+      <div class="eyebrow">Smart home installation in Cairns</div>
+      <h1 id="title">Smart living,<br><em>made simple.</em></h1>
+      <p>We design and install smart lighting, climate control and security for homes across Cairns.</p>
+      <div class="actions"><button class="pill gold" data-plan>Build my smart home</button>
+      <button class="tour" data-play="tour"><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span>Watch home tour</button></div>
+    </div>
+    <div class="spots" aria-label="Explore this example home" role="group">
+      <button class="spot blinds" data-spot="blinds" aria-label="Automatic blinds" aria-expanded="false" aria-controls="popover"><span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></button><button class="spot lights" data-spot="lights" aria-label="Smart lighting" aria-expanded="false" aria-controls="popover"><span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></button><button class="spot alarm" data-spot="alarm" aria-label="Door sensors and alarm" aria-expanded="false" aria-controls="popover"><span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
+      <div id="popover" hidden></div>
+    </div>
+    <div class="wrap base">
+      <a class="scroll" href="#solutions"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg>Scroll to explore</a>
+      <div class="scene"><span>Try a scene</span>
+        <div class="modes" role="group" aria-label="Preview home scenes">
+        <button data-mode="morning" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>Morning</button><button data-mode="evening" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-sunset"/></svg>Evening</button><button data-mode="night" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg>Night</button>
         </div>
-        <button class="hero-tour-button" type="button" data-tour><span class="tour-play-icon"><svg class="icon"><use href="#i-play"/></svg></span><span>Watch the home tour<small>35 seconds · sound on</small></span><svg class="icon"><use href="#i-diagonal"/></svg></button>
       </div>
-    </section>
+      <span id="sceneDescription" class="sr" aria-live="polite"></span>
+    </div>
+  </section>
+  <section class="platforms" aria-label="Compatible platforms">
+    <div class="wrap">
+      <span class="eyebrow">Works with</span>
+      <div><svg viewBox="0 0 32 36" fill="currentColor" aria-hidden="true"><path d="M30 26a17 17 0 0 1-3 6c-2 3-4 4-7 3-4-1.6-5-1.6-9 0-3 1-5-1-7-4C-4 18 2 7 10 8c3 0 5 2 7 1 6-2 9-2 13 3-6 4-6 11 0 14M16 8c0-4 3-8 8-8 0 4-3 8-8 8"/></svg>Apple Home</div>
+      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m3 14 13-11 13 11v14H3Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" fill="none"/><path d="M12 28v-9h8v9" fill="currentColor"/></svg>Google Home</div>
+      <div class="alexa"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14.5" fill="none" stroke="currentColor" stroke-width="4.25"/><path fill="currentColor" d="M13 33v-9c0 3 6 4 11-1 5-4 4-12 4-12l3 10-10 12Z"/></svg>amazon alexa</div>
+      <div><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M1 17 18 0l17 17v17H1Z"/><path d="M18 34V12m0 15L9 18m9 9 9-9" fill="none" stroke="var(--paper)" stroke-width="2.4"/><g fill="var(--paper)"><circle cx="9" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><circle cx="27" cy="18" r="2.5"/></g></svg>Home Assistant</div>
+    </div>
+  </section>
 
-  <section class="integrations container" aria-label="Compatible smart home platforms"><p>A familiar way to feel at home.</p><div class="integration-names"><span><svg class="icon"><use href="#i-home"/></svg>Home Assistant</span><span>Apple Home</span><span>Google Home</span><span class="alexa-name">amazon alexa</span></div><p class="compatibility-note">Platform compatibility depends on your devices and chosen setup.</p></section>
-
-  <section class="section container" id="solutions" aria-labelledby="solutions-title">
-      <div class="section-heading" id="experience"><div><p class="eyebrow">YOUR HOME. YOUR WAY.</p><h2 id="solutions-title">What would make<br>your day <em>easier?</em></h2></div><div><p>Watch a demo right in its card,<br>then add the service to your wish list.</p><a class="text-link plan-link" href="#builder">View my plan <span class="selection-count" aria-label="Selected features">0</span><svg class="icon"><use href="#i-arrow"/></svg></a></div></div>
-      <div class="solutions-grid"><article class="solution film-card" id="demo-garage" aria-labelledby="film-title-garage"><div class="solution-visual solution-demo"><video id="video-garage" class="feature-video" controls playsinline preload="none" poster="./assets/garage-poster.jpg?v=visual2" aria-label="Garage control demonstration"><source src="../garage-control.mp4.mp4" type="video/mp4">Your browser does not support embedded video. <a href="../garage-control.mp4.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Garage control demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 8 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>01</span>GARAGE</p><h3 id="film-title-garage">Garage control</h3><p>One tap and you are home.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="../garage-control.mp4.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Garage control" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-corridor-motion-lights" aria-labelledby="film-title-corridor-motion-lights"><div class="solution-visual solution-demo"><video id="video-corridor-motion-lights" class="feature-video" controls playsinline preload="none" poster="./corridor-motion-lights.jpg" aria-label="Motion lighting demonstration"><source src="./corridor-motion-lights.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./corridor-motion-lights.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Motion lighting demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 10 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>02</span>LIGHTING</p><h3 id="film-title-corridor-motion-lights">Motion lighting</h3><p>The hallway lights turn on as you walk through, then switch off again.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./corridor-motion-lights.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Motion lighting" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-automatic-blinds" aria-labelledby="film-title-automatic-blinds"><div class="solution-visual solution-demo"><video id="video-automatic-blinds" class="feature-video" controls playsinline preload="none" poster="./automatic-blinds.jpg" aria-label="Automatic blinds demonstration"><source src="./automatic-blinds.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./automatic-blinds.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Automatic blinds demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 10 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>03</span>COMFORT</p><h3 id="film-title-automatic-blinds">Automatic blinds</h3><p>Lower the blinds with a voice command without leaving the couch.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./automatic-blinds.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Automatic blinds" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-door-sensors-alarm" aria-labelledby="film-title-door-sensors-alarm"><div class="solution-visual solution-demo"><video id="video-door-sensors-alarm" class="feature-video" controls playsinline preload="none" poster="./door-sensors-alarm.jpg" aria-label="Door sensors and alarm demonstration"><source src="./door-sensors-alarm.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./door-sensors-alarm.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Door sensors and alarm demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 10 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>04</span>SECURITY</p><h3 id="film-title-door-sensors-alarm">Door sensors and alarm</h3><p>Know when a monitored door opens and trigger an alarm.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./door-sensors-alarm.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Door sensors and alarm" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-lighting" aria-labelledby="film-title-lighting"><div class="solution-visual solution-demo"><video id="video-lighting" class="feature-video" controls playsinline preload="none" poster="./assets/living-room.webp" aria-label="Smart lighting demonstration"><source src="../smart-lights.mp4.mp4" type="video/mp4">Your browser does not support embedded video. <a href="../smart-lights.mp4.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Smart lighting demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 8 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>05</span>LIGHTING</p><h3 id="film-title-lighting">Smart lighting</h3><p>From bright mornings to movie nights.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="../smart-lights.mp4.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Smart lighting" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-climate" aria-labelledby="film-title-climate"><div class="solution-visual solution-demo"><video id="video-climate" class="feature-video" controls playsinline preload="none" poster="./ac-control-dec22.jpg" aria-label="AC control demonstration"><source src="./ac-control-dec22.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./ac-control-dec22.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play AC control demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 10 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>06</span>COMFORT</p><h3 id="film-title-climate">AC control</h3><p>Cool your space before you arrive.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./ac-control-dec22.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="AC control" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-keyless-entry" aria-labelledby="film-title-keyless-entry"><div class="solution-visual solution-demo"><video id="video-keyless-entry" class="feature-video" controls playsinline preload="none" poster="./keyless-entry.jpg" aria-label="Smart door lock demonstration"><source src="./keyless-entry.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./keyless-entry.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Smart door lock demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 10 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>07</span>SMART ACCESS</p><h3 id="film-title-keyless-entry">Smart door lock</h3><p>Unlock the front door with your phone instead of reaching for your keys.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./keyless-entry.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Smart door lock" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-laundry-alerts" aria-labelledby="film-title-laundry-alerts"><div class="solution-visual solution-demo"><video id="video-laundry-alerts" class="feature-video" controls playsinline preload="none" poster="./laundry-alerts.jpg" aria-label="Laundry notification demonstration"><source src="./laundry-alerts.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./laundry-alerts.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Laundry notification demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 10 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>08</span>EVERYDAY ROUTINES</p><h3 id="film-title-laundry-alerts">Laundry notification</h3><p>Get a notification when your washing cycle finishes.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./laundry-alerts.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Laundry notification" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution film-card" id="demo-goodnight" aria-labelledby="film-title-goodnight"><div class="solution-visual solution-demo"><video id="video-goodnight" class="feature-video" controls playsinline preload="none" poster="./assets/goodnight-poster.jpg" aria-label="Good night routine demonstration"><source src="./good-night-brand-corrected.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./good-night-brand-corrected.mp4">Open the demo</a>.</video><button class="video-play demo-preview" type="button" hidden aria-label="Play Good night routine demo"><span class="demo-play-disc" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="demo-play-caption" aria-hidden="true">See it in action <span class="demo-caption-dot">·</span> 9 sec</span></button></div><div class="solution-body"><p class="solution-category"><span>09</span>ROUTINES</p><h3 id="film-title-goodnight">Good night routine</h3><p>Set your lights and bedtime routine with one tap.</p><p class="video-error" role="status" hidden>This video couldn’t load. <a href="./good-night-brand-corrected.mp4" target="_blank" rel="noopener">Open it directly</a>.</p><button class="add-feature" type="button" data-feature="Good night routine" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article>
-<article class="solution"><div class="solution-visual visual-voice-control"><img src="./assets/voice-speaker.jpg" alt="A white smart speaker in a bright room" loading="lazy" decoding="async" width="1000" height="667"></div><div class="solution-body"><p class="solution-category"><span>10</span>VOICE CONTROL</p><h3>Voice control</h3><p>A little help, without lifting a finger.</p><button class="add-feature" type="button" data-feature="Voice control" aria-pressed="false"><span>Add to my plan</span><svg class="icon"><use href="#i-plus"/></svg></button></div></article></div>
-      <p class="solutions-demo-note">Illustrative demos. Your options depend on your devices and chosen setup.</p>
-      <div class="plan-nudge"><span id="plan-status" role="status">A few ideas or a whole wish list. Make it yours.</span><a class="text-link" href="#builder">Choose the little details <svg class="icon"><use href="#i-arrow"/></svg></a></div>
-    </section>
-
-  <section class="section container" id="packages" aria-labelledby="packages-title">
-      <div class="section-heading"><div><p class="eyebrow">A SIMPLE PLACE TO START.</p><h2 id="packages-title">Small beginnings.<br><em>Big possibilities.</em></h2></div><p>Pick a package or start with one upgrade.<br>We’ll check what works in your home and give you a clear quote.</p></div>
-      <div class="packages-grid">
-        <article class="package"><p class="overline">EVERYDAY COMFORT</p><h3>Comfort Starter</h3><p class="package-description">Come home to a cool, lit house.</p><div class="price">From $300<span>— installation and setup</span></div><p class="package-description">Hardware is extra, charged at cost with no markup. You get a full itemised quote before any work starts.</p><ul><li>AC control</li><li>Smart lighting</li><li>Voice control</li></ul><details class="package-details"><summary>How Comfort Starter works</summary><p><strong>Your home, working the way it should — cool when you get home, lights that just know.</strong></p><ul><li><strong>AC control:</strong> Smart air con controlled from your phone or watch, from anywhere</li><li><strong>Smart lighting:</strong> Smart lights on schedules — on at sunset, off at midnight</li><li><strong>Motion lighting:</strong> Hallway and corridor lights that turn on by themselves when you walk in, and off seconds after you leave</li><li>Voice control with Alexa or Siri</li><li><strong>Good night routine:</strong> “Good night” scene — one phrase locks the doors, closes the blinds, arms the house, sets the air con, and the speaker confirms out loud</li><li>“Good morning” scene — the reverse</li></ul><p>Scenes and remote controls depend on compatible devices and your setup.</p></details><button class="button button-outline package-choice" type="button" data-package="Comfort Starter">Add Comfort Starter to my list <svg class="icon"><use href="#i-arrow"/></svg></button></article>
-        <article class="package featured"><span class="package-tag">SECURITY &amp; PEACE OF MIND</span><p class="overline">A SIMPLER NIGHT ROUTINE</p><h3>Security First</h3><p class="package-description">Doors watched all night. No keys to lose.</p><div class="price">From $450<span>— installation and setup</span></div><p class="package-description">Hardware is extra, charged at cost with no markup. You get a full itemised quote before any work starts.</p><ul><li>Door sensors and alarm</li><li>Midnight automation</li><li>Smart door lock</li><li>Smart lighting</li></ul><details class="package-details"><summary>How Security First works</summary><p><strong>Sleep knowing the house wakes up before anyone gets near your keys.</strong></p><ul><li><strong>Door sensors and alarm:</strong> Small sensors on the doors that matter</li><li>If a monitored door opens at night while the system is armed, the siren sounds and selected lights turn on</li><li>Everyone set up to receive alerts gets a phone notification showing which door opened</li><li><strong>Midnight automation:</strong> The system can arm itself at midnight, so there’s nothing to remember</li><li>One tap arms the system when you go away</li><li>At midnight, compatible doors can lock automatically and configured phones can get a message confirming the system is armed</li></ul><p>We’ll confirm which devices and automations work in your home before you go ahead.</p></details><button class="button button-dark package-choice" type="button" data-package="Security First">Add Security First to my list <svg class="icon"><use href="#i-arrow"/></svg></button></article>
-        <article class="package"><p class="overline">EVERYTHING IN ONE PLACE</p><h3>Whole Home</h3><p class="package-description">Everything, together in one app.</p><div class="price custom-price">Priced for your home<span>— get a free quote</span></div><p class="package-description">Hardware is extra, charged at cost with no markup. You get a full itemised quote before any work starts.</p><ul><li>AC control &amp; Garage control</li><li>Smart lighting, Automatic blinds &amp; Voice control</li><li>Door sensors and alarm &amp; Midnight automation</li><li>Good night routine and good morning scene</li><li>Everything in One Place (whole-home setup)</li></ul><details class="package-details"><summary>How Whole Home works</summary><p><strong>Everything handled — security, comfort and the little things, all in one.</strong></p><p>Includes everything in Security First and Comfort Starter, plus:</p><ul><li><strong>Garage control:</strong> Smart garage — open from anywhere, and a phone alert the moment it opens, even via the in-house button</li><li><strong>Smart door lock:</strong> Keyless front door — fingerprint, phone or watch, no keys</li><li>Automatic blinds in the bedroom and living room</li><li>Strip lighting</li><li><strong>Laundry notification:</strong> Laundry alerts — washer starts and finishes, dryer done</li><li><strong>Smart fan control and Smart switches:</strong> Smart fans and light switches</li></ul><p>We’ll confirm which devices and automations work in your home before you go ahead.</p></details><button class="button button-outline package-choice" type="button" data-package="Whole Home">Add Whole Home to my list <svg class="icon"><use href="#i-arrow"/></svg></button></article>
-      </div><p class="pricing-note">Start with a free initial consultation. We’ll check compatibility and explain what’s included, what works offline, and the full cost of equipment and installation before you decide.</p>
-    </section>
-
-  <section class="builder-section" id="builder" aria-labelledby="builder-title"><div class="container">
-      <div class="section-heading"><div><p class="eyebrow">CUSTOM SMART HOME PACKAGE</p><h2 id="builder-title">Build your own<br><em>smart home.</em></h2></div><p>Pick the features you want for your home.<br>Request a personalised quote for your selection.</p></div>
-      <div class="builder-layout"><div class="builder-options">
-        <fieldset class="builder-group"><legend><span>01</span> Light & comfort</legend><div class="builder-option-grid">
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Motion lighting" value="Motion lighting" aria-labelledby="label-motion"><span class="option-photo"><img src="./assets/living-room.webp" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-motion">Motion lighting</strong><small>Lights on when you walk in.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Smart switches" value="Smart switches" aria-labelledby="label-switches"><span class="option-photo"><img src="./assets/home-dashboard.webp" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-switches">Smart switches</strong><small>Simple control on the wall.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="AC control" value="AC control" aria-labelledby="label-ac"><span class="option-photo"><img src="./ac-control-dec22.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-ac">AC control</strong><small>Cool before you get home.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Smart lighting" value="Smart lighting" aria-labelledby="label-smart-lighting"><span class="option-photo"><img src="./assets/lighting-poster.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-smart-lighting">Smart lighting</strong><small>Set the right lighting from your phone or with a scene.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Strip lighting" value="Strip lighting" aria-labelledby="label-strip-lights"><span class="option-photo"><img src="./assets/lighting-poster.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-strip-lights">Strip lighting</strong><small>Add soft accent lighting under cabinets or behind a TV.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Automatic blinds" value="Automatic blinds" aria-labelledby="label-automatic-blinds"><span class="option-photo"><img src="./automatic-blinds.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-automatic-blinds">Automatic blinds</strong><small>Open or close compatible blinds by voice or on a schedule.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Smart fan control" value="Smart fan control" aria-labelledby="label-fan-control"><span class="option-photo"><img src="./assets/home-dashboard.webp" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-fan-control">Smart fan control</strong><small>Control compatible fans from your phone or a routine.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-        </div></fieldset>
-        <fieldset class="builder-group"><legend><span>02</span> Arrive & feel secure</legend><div class="builder-option-grid">
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Smart door lock" value="Smart door lock" aria-labelledby="label-lock"><span class="option-photo"><img src="./assets/smart-lock.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-lock">Smart door lock</strong><small>Let yourself in, simply.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Doorbell camera" value="Doorbell camera" aria-labelledby="label-doorbell"><span class="option-photo"><img src="./assets/doorbell.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-doorbell">Doorbell camera</strong><small>See who is at the door.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Garage control" value="Garage control" aria-labelledby="label-garage"><span class="option-photo"><img src="./assets/garage-poster.jpg?v=visual2" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-garage">Garage control</strong><small>Open with your phone.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Door sensors and alarm" value="Door sensors and alarm" aria-labelledby="label-security-alerts"><span class="option-photo"><img src="./door-sensors-alarm.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-security-alerts">Door sensors and alarm</strong><small>Get an alert when a monitored door opens.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Midnight automation" value="Midnight automation" aria-labelledby="label-midnight-automation"><span class="option-photo"><img src="./assets/goodnight-poster.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-midnight-automation">Midnight automation</strong><small>Schedule compatible doors to lock and the alarm to arm.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-        </div></fieldset>
-        <fieldset class="builder-group"><legend><span>03</span> Your everyday, made easier</legend><div class="builder-option-grid">
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Good night routine" value="Good night routine" aria-labelledby="label-goodnight"><span class="option-photo"><img src="./assets/goodnight-poster.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-goodnight">Good night routine</strong><small>One tap to settle in.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Movie mode" value="Movie mode" aria-labelledby="label-movie"><span class="option-photo"><img src="./assets/phone-control.webp" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-movie">Movie mode</strong><small>Set the scene for a film.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Robot vacuum" value="Robot vacuum" aria-labelledby="label-vacuum"><span class="option-photo"><img src="./assets/robot-vacuum.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-vacuum">Robot vacuum</strong><small>A cleaner home, on schedule.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Laundry notification" value="Laundry notification" aria-labelledby="label-laundry"><span class="option-photo"><img src="./assets/laundry.jpg" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-laundry">Laundry notification</strong><small>Know when the wash is done.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Voice control" value="Voice control" aria-labelledby="label-voice-control"><span class="option-photo"><img src="./assets/living-room.webp" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-voice-control">Voice control</strong><small>Control compatible lights, blinds and other devices by voice.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-          <label class="builder-option"><input type="checkbox" class="builder-checkbox" data-feature="Custom automations" value="Custom automations" aria-labelledby="label-custom-automations"><span class="option-photo"><img src="./assets/living-room.webp" alt="" loading="lazy" decoding="async" width="240" height="180"></span><span class="option-copy"><strong id="label-custom-automations">Custom automations</strong><small>Connect multiple devices into a routine that suits your home.</small></span><span class="option-check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span></label>
-        </div></fieldset>
-      </div><aside class="builder-summary" aria-labelledby="builder-summary-title"><div class="builder-summary-top"><span class="builder-house"><svg class="icon"><use href="#i-home"/></svg></span><span class="overline">MADE FOR YOUR EVERYDAY</span></div><h3 id="builder-summary-title">A home that’s <em>yours.</em></h3><p class="builder-summary-intro">Review the services you’d like quoted.</p><div class="builder-list-heading"><p id="builder-selection-status" role="status">Your wish list is ready to begin.</p><button id="builder-clear-plan" class="clear-plan" type="button" hidden>Clear all</button></div><p id="builder-empty">Tap a feature to add it here. You can change your mind or add more at any time.</p><div id="builder-selected-features" class="selected-features"></div><div id="builder-selected-package" class="selected-package" hidden></div><a class="button button-dark builder-quote-link" href="#contact">Request my custom quote <svg class="icon"><use href="#i-arrow"/></svg></a><p class="builder-quote-note">Your choices will be included in your enquiry. We’ll confirm device compatibility and the full cost with you.</p><a class="builder-help-link" href="#contact">Not sure yet? Let’s talk it through.</a></aside></div>
-    </div></section>
-
-  <section class="contact-section dark-section" id="contact" aria-labelledby="contact-title"><div class="container contact-layout">
-      <div class="contact-copy"><p class="eyebrow"><span class="status-dot"></span> LET’S MAKE HOME FEEL EVEN BETTER.</p><h2 id="contact-title">Your smarter home<br>starts with a<br><em>conversation.</em></h2><p>No need to have it all figured out. Tell us a little about your home and we’ll help with the next step.</p><div class="contact-location"><svg class="icon"><use href="#i-pin"/></svg><span>Cairns & surrounding suburbs<br><small>Free initial consultation</small></span></div><div class="your-plan"><div class="your-plan-heading"><h3>Your wish list</h3><button id="clear-plan" class="clear-plan" type="button" hidden>Clear all</button></div><p id="empty-plan">Choose features or a package in the enquiry form. Your selections will appear here.</p><div id="selected-features" class="selected-features"></div><div id="selected-package" class="selected-package" hidden></div></div></div>
-      <div class="form-panel"><h3>Tell us about your home.</h3><p class="form-intro">A few details are all we need to get started.</p><form id="quote-form" action="https://formspree.io/f/xjgqbbdq" method="POST"><input type="hidden" name="_subject" value="New SmartHome Cairns enquiry — redesigned website"><input type="hidden" name="selected_features" id="features-input"><input type="hidden" name="selected_package" id="package-input"><div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div><div class="quote-options"><h4>What would you like quoted?</h4><fieldset><legend>Choose a package (optional)</legend><div class="quote-package-options"><button type="button" class="package-choice" data-package="Comfort Starter" aria-pressed="false">Comfort Starter</button><button type="button" class="package-choice" data-package="Security First" aria-pressed="false">Security First</button><button type="button" class="package-choice" data-package="Whole Home" aria-pressed="false">Whole Home</button></div></fieldset><details><summary>Choose individual features <span>(optional)</span></summary><fieldset><legend>Available features</legend><div class="quote-feature-options"><label><input type="checkbox" class="builder-checkbox" data-feature="Motion lighting" value="Motion lighting"> Motion lighting</label><label><input type="checkbox" class="builder-checkbox" data-feature="Smart switches" value="Smart switches"> Smart switches</label><label><input type="checkbox" class="builder-checkbox" data-feature="AC control" value="AC control"> AC control</label><label><input type="checkbox" class="builder-checkbox" data-feature="Smart lighting" value="Smart lighting"> Smart lighting</label><label><input type="checkbox" class="builder-checkbox" data-feature="Strip lighting" value="Strip lighting"> Strip lighting</label><label><input type="checkbox" class="builder-checkbox" data-feature="Automatic blinds" value="Automatic blinds"> Automatic blinds</label><label><input type="checkbox" class="builder-checkbox" data-feature="Smart fan control" value="Smart fan control"> Smart fan control</label><label><input type="checkbox" class="builder-checkbox" data-feature="Smart door lock" value="Smart door lock"> Smart door lock</label><label><input type="checkbox" class="builder-checkbox" data-feature="Doorbell camera" value="Doorbell camera"> Doorbell camera</label><label><input type="checkbox" class="builder-checkbox" data-feature="Garage control" value="Garage control"> Garage control</label><label><input type="checkbox" class="builder-checkbox" data-feature="Door sensors and alarm" value="Door sensors and alarm"> Door sensors and alarm</label><label><input type="checkbox" class="builder-checkbox" data-feature="Midnight automation" value="Midnight automation"> Midnight automation</label><label><input type="checkbox" class="builder-checkbox" data-feature="Good night routine" value="Good night routine"> Good night routine</label><label><input type="checkbox" class="builder-checkbox" data-feature="Movie mode" value="Movie mode"> Movie mode</label><label><input type="checkbox" class="builder-checkbox" data-feature="Robot vacuum" value="Robot vacuum"> Robot vacuum</label><label><input type="checkbox" class="builder-checkbox" data-feature="Laundry notification" value="Laundry notification"> Laundry notification</label><label><input type="checkbox" class="builder-checkbox" data-feature="Voice control" value="Voice control"> Voice control</label><label><input type="checkbox" class="builder-checkbox" data-feature="Custom automations" value="Custom automations"> Custom automations</label></div></fieldset></details></div><div class="form-grid"><div class="field"><label for="name">Your name <span>*</span></label><input id="name" name="name" autocomplete="name" placeholder="Full name" maxlength="120" required></div><div class="field"><label for="phone">Phone number <span>*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="04xx xxx xxx" maxlength="40" required></div><div class="field full"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="200" required></div><div class="field"><label for="suburb">Suburb</label><input id="suburb" name="suburb" autocomplete="address-level2" placeholder="Where’s home?" maxlength="120"></div><div class="field"><label for="property">Your property</label><select id="property" name="property"><option value="Not specified">Select an option</option><option>Existing home</option><option>New build / renovation</option><option>Rental property</option><option>Not sure yet</option></select></div><div class="field full"><label for="message">What would you love your home to do?</label><textarea id="message" name="message" rows="4" maxlength="4000" placeholder="A room, a routine, a wish list… tell us what you’re thinking."></textarea></div></div><button class="button button-dark submit-button" type="submit" id="submit-button"><span>Let’s plan my smart home</span><svg class="icon"><use href="#i-arrow"/></svg></button><p class="privacy-note">Your details are used to respond to your enquiry. This form is securely processed by Formspree.</p><p id="form-feedback" class="form-feedback" role="status" tabindex="-1" hidden></p></form></div>
-    </div></section>
-
-  <section class="container hybrid-extras" aria-label="More information about Aussie Smart Home">
-  <details class="hybrid-more">
-    <summary><span>How we work</span><span class="hybrid-expand" aria-hidden="true"></span></summary>
-    <div class="hybrid-more-body"><div class="container promise-strip"><p><span>01</span>Designed around your life</p><p><span>02</span>Connected in one place</p><p><span>03</span>Set up & supported locally</p></div>
-<section class="approach-section" id="our-approach" aria-labelledby="approach-title"><div class="container approach-layout">
-      <div class="approach-photo"><img src="./assets/phone-control.webp" width="1536" height="1024" loading="lazy" alt="A phone brings smart home controls together in one place"><div class="approach-detail-photo"><img src="./assets/door-sensor.webp" alt="A door sensor sending a phone alert" width="420" height="280" loading="lazy"><span>A door opens. You know.</span></div><div class="photo-note"><svg class="icon"><use href="#i-home"/></svg><p>Your home, connected.<br><span>Your life, a little simpler.</span></p></div></div>
-      <div class="approach-copy"><p class="eyebrow">GOOD TECHNOLOGY FEELS NATURAL.</p><h2 id="approach-title">We do the setup.<br>You do the <em>living.</em></h2><p>We choose the devices, connect your home and show you how it all works.</p><div class="approach-points"><div><svg class="icon"><use href="#i-check"/></svg><span><strong>Your lifestyle comes first.</strong>Your home. Your routines. Your budget.</span></div><div><svg class="icon"><use href="#i-check"/></svg><span><strong>A familiar way to take control.</strong>Phone, voice or a simple dashboard.</span></div><div><svg class="icon"><use href="#i-check"/></svg><span><strong>Local help, from the start.</strong>A proper handover and local support.</span></div></div><a class="text-link" href="#contact">Meet your home’s next chapter <svg class="icon"><use href="#i-arrow"/></svg></a></div>
-    </div></section>
-<section class="process-section container" aria-labelledby="process-title"><div class="process-intro"><p class="eyebrow">FROM AN IDEA TO EVERYDAY EASE.</p><h2 id="process-title">A simple way <em>home.</em></h2></div><ol class="process-steps"><li><span>01</span><h3>Let’s talk</h3><p>A free consultation about your home, ideas and budget.</p></li><li><span>02</span><h3>A plan for you</h3><p>The right devices and a clear, personalised recommendation.</p></li><li><span>03</span><h3>We connect it</h3><p>Installation, configuration and routines brought together.</p></li><li><span>04</span><h3>Make it yours</h3><p>A guided handover, so you feel confident using it all.</p></li></ol></section></div>
-  </details>
-  <details class="hybrid-more">
-    <summary><span>Frequently asked questions</span><span class="hybrid-expand" aria-hidden="true"></span></summary>
-    <div class="hybrid-more-body"><section class="faq-section container" aria-labelledby="faq-title"><div><p class="eyebrow">A FEW GOOD QUESTIONS.</p><h2 id="faq-title">Wondering<br>about <em>something?</em></h2><p>We’ll help make sense of the details.</p></div><div class="faq-list">
-      <details><summary>Can I start with just one room?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Absolutely. Start with a useful upgrade, such as lighting or AC control, and add more as your needs grow. We can help you choose devices that fit your longer-term plans.</p></details>
-      <details><summary>Can you use devices I already have?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Often, yes. Tell us the brands and model numbers you own. We’ll check compatibility before recommending how to connect them or whether anything needs replacing.</p></details>
-      <details><summary>Will everything need an internet connection?<svg class="icon"><use href="#i-plus"/></svg></summary><p>It depends on your devices and setup. With a compatible local setup, wall switches and remotes can still work, and routines such as scheduled lights or locking can keep running. Away-from-home control and some cloud or voice features need internet. We’ll confirm exactly what works offline for your home.</p></details>
-      <details><summary>How much will my package cost?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Installation and setup start at $300 for Comfort Starter and $450 for Security First. Hardware is extra and charged at cost with no markup. Whole Home is quoted for your home. You’ll get an itemised quote before any work starts.</p></details>
-      <details><summary>Do I need to be good with technology?<svg class="icon"><use href="#i-plus"/></svg></summary><p>No. We set up your chosen controls and routines, then walk you through how to use them. The goal is to make everyday life simpler for everyone in your household.</p></details>
-    </div></section></div>
-  </details>
-</section>
-  </main>
-  <dialog class="tour-dialog" id="home-tour-dialog" aria-labelledby="tour-title"><div class="tour-dialog-heading"><div><p class="overline">A LITTLE TOUR OF THE POSSIBILITIES</p><h2 id="tour-title">Home, working around you.</h2></div><button id="close-tour" class="close-tour" type="button" aria-label="Close home tour"><svg class="icon"><use href="#i-close"/></svg></button></div><video id="tour-video" controls playsinline preload="none" poster="./assets/lighting-poster.jpg" aria-label="35-second smart home tour with audio and on-screen captions"><source src="./home-tour-branded-with-audio.mp4" type="video/mp4"><a href="./home-tour-branded-with-audio.mp4">Open the home tour</a></video><p class="tour-summary">Lights → comfort → a welcome home → good night.</p><p id="tour-error" class="video-error" role="status" hidden>The tour couldn’t load. <a href="./home-tour-branded-with-audio.mp4">Open it directly</a>.</p><a class="text-link tour-explore" href="#experience">Explore the individual demos <svg class="icon"><use href="#i-arrow"/></svg></a></dialog>
-
-  <footer class="site-footer"><div class="container footer-top"><a class="wordmark" href="#top" aria-label="Aussie Smart Home home"><span class="brand-icon"><svg class="icon"><use href="#i-home"/></svg></span><span>Aussie<span class="brand-location">SMART HOME</span></span></a><p>Smart living. Made personal.</p><a class="text-link" href="#top">Back to top <svg class="icon"><use href="#i-diagonal"/></svg></a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Aussie Smart Home</span><span>Thoughtfully connected in Far North Queensland.</span></div></footer>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script>
-/* A brief, non-autoplay invitation only when a demo first comes into view. */
-(() => {
-  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      const button = entry.target.querySelector('.demo-preview');
-      if (button) button.classList.add('demo-attention');
-      observer.unobserve(entry.target);
-    }
-  }, { threshold: .35 });
-  document.querySelectorAll('.solution-demo').forEach(media => observer.observe(media));
-})();
-</script>
+  <section class="section wrap" id="solutions">
+    <div class="section-head" id="experience">
+      <div><div class="eyebrow">Explore solutions</div><h2>See it <em>in action.</em></h2></div>
+      <div class="rail-nav"><button id="all" class="under" aria-expanded="false" aria-controls="films">View all solutions</button><button id="prev" class="circle" aria-label="Previous solutions"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button><button id="next" class="circle" aria-label="Next solutions"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+    </div>
+    <div class="rail" id="films" aria-label="Smart home demonstrations" role="region" tabindex="0">
+    <article id="demo-garage">
+      <button class="poster" data-play="garage" aria-label="Watch Garage control demo, 8 seconds"><img src="assets/garage.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:08</span></button>
+      <h3>Garage control</h3><p>Open your garage from your phone and get an alert when the door opens.</p><button class="add" data-add="Garage control" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-motion">
+      <button class="poster" data-play="motion" aria-label="Watch Motion lighting demo, 10 seconds"><img src="assets/motion.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:10</span></button>
+      <h3>Motion lighting</h3><p>Walk down the hallway at night and the lights follow you, then switch off.</p><button class="add" data-add="Motion lighting" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-blinds">
+      <button class="poster" data-play="blinds" aria-label="Watch Automatic blinds demo, 10 seconds"><img src="assets/blinds.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:10</span></button>
+      <h3>Automatic blinds</h3><p>Bring in the morning light or shade the room with a voice command.</p><button class="add" data-add="Automatic blinds" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-alarm">
+      <button class="poster" data-play="alarm" aria-label="Watch Door sensors and alarm demo, 10 seconds"><img src="assets/alarm.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:10</span></button>
+      <h3>Door sensors and alarm</h3><p>Get an alert when a monitored door opens and sound a siren when armed.</p><button class="add" data-add="Door sensors and alarm" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-lights">
+      <button class="poster" data-play="lights" aria-label="Watch Smart lighting demo, 8 seconds"><img src="assets/lights.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:08</span></button>
+      <h3>Smart lighting</h3><p>Set your lights to come on at sunset or dim them for a film.</p><button class="add" data-add="Smart lighting" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-ac">
+      <button class="poster" data-play="ac" aria-label="Watch AC control demo, 10 seconds"><img src="assets/ac.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:10</span></button>
+      <h3>AC control</h3><p>Cool the living room on your way home from a hot day in Cairns.</p><button class="add" data-add="AC control" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-lock">
+      <button class="poster" data-play="lock" aria-label="Watch Smart door lock demo, 10 seconds"><img src="assets/lock.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:10</span></button>
+      <h3>Smart door lock</h3><p>Let yourself in with your phone, watch or fingerprint.</p><button class="add" data-add="Smart door lock" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-laundry">
+      <button class="poster" data-play="laundry" aria-label="Watch Laundry notification demo, 10 seconds"><img src="assets/laundry.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:10</span></button>
+      <h3>Laundry notification</h3><p>Get a message when the wash finishes, wherever you are.</p><button class="add" data-add="Laundry notification" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-bedtime">
+      <button class="poster" data-play="bedtime" aria-label="Watch Good night routine demo, 9 seconds"><img src="assets/bedtime.webp" loading="lazy" alt=""><span class="disc"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="length">0:09</span></button>
+      <h3>Good night routine</h3><p>Lock up, close the blinds and switch off the lights with a single tap.</p><button class="add" data-add="Good night routine" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+<article id="demo-voice">
+      <div class="poster"><img src="assets/voice.webp" alt="Smart speaker" loading="lazy"></div>
+      <h3>Voice control</h3><p>Ask Siri or Alexa to adjust the lights or run a whole routine.</p><button class="add" data-add="Voice control" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Add to my plan</span></button>
+    </article>
+    </div>
+    <p class="note">Illustrative demos. We’ll check which features and platforms work with your devices.</p>
+  </section>
+  <section class="section dark" id="packages">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Packages & pricing</div><h2>Find your <em>starting point.</em></h2></div><p>Prices cover installation and setup. Hardware is extra, charged at cost with no markup.</p></div>
+      <div class="options">
+      <article class="pack"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>
+        <h3>Comfort Starter</h3><p>A cool, softly lit home when you arrive.</p>
+        <div class="price">From $300</div>
+        <ul class="included"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>AC and voice control</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Smart and motion lighting</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Morning and bedtime routines</li></ul>
+        <details class="package-details"><summary>Full inclusions <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li><strong>AC control:</strong> Smart air con controlled from your phone or watch, from anywhere</li><li><strong>Smart lighting:</strong> Smart lights on schedules — on at sunset, off at midnight</li><li><strong>Motion lighting:</strong> Hallway and corridor lights that turn on by themselves when you walk in, and off seconds after you leave</li><li>Voice control with Alexa or Siri</li><li><strong>Good night routine:</strong> “Good night” scene — one phrase locks the doors, closes the blinds, arms the house, sets the air con, and the speaker confirms out loud</li><li>“Good morning” scene — the reverse</li></ul><p>Scenes and remote controls depend on compatible devices and your setup.</p></details>
+        <button data-select="Comfort Starter" class="pill border">Choose Comfort Starter</button>
+      </article>
+<article class="pack"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+        <h3>Security First</h3><p>Know when a door opens after dark.</p>
+        <div class="price">From $450</div>
+        <ul class="included"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Door sensors and alarm</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Smart lock and lighting</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Automatic arming at midnight</li></ul>
+        <details class="package-details"><summary>Full inclusions <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li><strong>Door sensors and alarm:</strong> Small sensors on the doors that matter</li><li>If a monitored door opens at night while the system is armed, the siren sounds and selected lights turn on</li><li>Everyone set up to receive alerts gets a phone notification showing which door opened</li><li><strong>Midnight automation:</strong> The system can arm itself at midnight, so there’s nothing to remember</li><li>One tap arms the system when you go away</li><li>At midnight, compatible doors can lock automatically and configured phones can get a message confirming the system is armed</li></ul><p>We’ll confirm which devices and automations work in your home before you go ahead.</p></details>
+        <button data-select="Security First" class="pill border">Choose Security First</button>
+      </article>
+<article class="pack"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>
+        <h3>Whole Home</h3><p>Bring all your devices into one app.</p>
+        <div class="price">Custom quote</div>
+        <ul class="included"><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Both starter packages</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Garage, blinds and fan control</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Laundry alerts and smart switches</li></ul>
+        <details class="package-details"><summary>Full inclusions <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Includes everything in Security First and Comfort Starter, plus:</p><ul><li><strong>Garage control:</strong> Smart garage — open from anywhere, and a phone alert the moment it opens, even via the in-house button</li><li><strong>Smart door lock:</strong> Keyless front door — fingerprint, phone or watch, no keys</li><li>Automatic blinds in the bedroom and living room</li><li>Strip lighting</li><li><strong>Laundry notification:</strong> Laundry alerts — washer starts and finishes, dryer done</li><li><strong>Smart fan control and Smart switches:</strong> Smart fans and light switches</li></ul><p>We’ll confirm which devices and automations work in your home before you go ahead.</p></details>
+        <button data-select="Whole Home" class="pill border">Choose Whole Home</button>
+      </article>
+      </div>
+      <p class="custom">Prefer to choose individual features? <button class="under" data-plan>Build your own plan</button></p>
+    </div>
+  </section>
+  <section class="section wrap process" id="process">
+    <div class="process-art"><img src="assets/morning.webp" loading="lazy" alt="A sunlit living room opening onto a tropical garden"></div>
+    <div><div class="eyebrow">How it works</div><h2>From first chat<br>to <em>first tap.</em></h2>
+    <ol><li><h3>Free consultation</h3><p>Tell us about your rooms, routines and budget. We’ll check what you already own.</p></li><li><h3>Your itemised quote</h3><p>See which devices we recommend, what works offline and what each part costs.</p></li><li><h3>Installation and setup</h3><p>We connect your devices and set up the routines you’ve chosen.</p></li><li><h3>Handover and local support</h3><p>We’ll walk you through the controls and help you make adjustments as you settle in.</p></li></ol>
+    </div>
+  </section>
+  <section id="faq" class="section wrap faq"><div><div class="eyebrow">FAQs</div><h2>Common <em>questions.</em></h2></div>
+    <div><details><summary>Can I start with just one room?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Absolutely. Start with a useful upgrade, such as lighting or AC control, and add more as your needs grow. We can help you choose devices that fit your longer-term plans.</p></details>
+<details><summary>Can you use devices I already have?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Often, yes. Tell us the brands and model numbers you own. We’ll check compatibility before recommending how to connect them or whether anything needs replacing.</p></details>
+<details><summary>Will everything need an internet connection?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>It depends on your devices and setup. With a compatible local setup, wall switches and remotes can still work, and routines such as scheduled lights or locking can keep running. Away-from-home control and some cloud or voice features need internet. We’ll confirm exactly what works offline for your home.</p></details>
+<details><summary>How much will my package cost?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Installation and setup start at $300 for Comfort Starter and $450 for Security First. Hardware is extra and charged at cost with no markup. Whole Home is quoted for your home. You’ll get an itemised quote before any work starts.</p></details>
+<details><summary>Do I need to be good with technology?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>No. We set up your chosen controls and routines, then walk you through how to use them. The goal is to make everyday life simpler for everyone in your household.</p></details></div>
+  </section>
+  <section class="end"><div class="wrap"><div class="eyebrow">Cairns & surrounding suburbs</div>
+    <h2>What would you like<br>your home <em>to do?</em></h2>
+    <button class="pill gold" data-quote>Get a free quote</button></div></section>
+</main>
+<footer class="dark"><div class="wrap"><div><a class="brand" href="#top" aria-label="Aussie Smart Home"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M3 19 22 3l19 16M7 16v23h30V16M14 22q8-7 16 0m-12 4q4-3.6 8 0" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/><circle cx="22" cy="31" r="1.8" fill="currentColor"/></svg><span>Aussie<span>Smart Home</span></span></a><nav aria-label="Footer"><a href="#solutions">Solutions</a><a href="#packages">Packages</a><a href="#process">How it works</a><a href="#faq">FAQs</a></nav><a href="#top" class="under">Back to top</a></div><div>© 2026 Aussie Smart Home<span>Cairns, Queensland</span></div></div></footer>
+<dialog id="player" aria-labelledby="filmTitle">
+  <div class="dialog-top"><h3 id="filmTitle">Home tour</h3><button class="circle" data-close aria-label="Close video"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <video controls playsinline preload="none" aria-label="Smart home demonstration"></video>
+  <div id="videoError" role="status" hidden>Video unavailable here. <a target="_blank" rel="noopener" class="under">Open the original video</a></div>
+  <div class="film-foot"><p></p><div></div></div>
+</dialog>
+<dialog id="planner" aria-labelledby="planTitle">
+ <div class="panel">
+  <div class="dialog-top"><h2 id="planTitle" tabindex="-1">My plan</h2><button class="circle" data-close aria-label="Close panel"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <div id="choices" class="panel-scroll">
+    <p>Choose a package, individual features or both. We’ll check compatibility before quoting.</p>
+    <div class="basket"><button class="under clear" hidden>Clear all</button><h3>Your selections</h3><div class="chips"></div></div>
+    <h3>Packages</h3>
+    <div class="pick-packs"><button data-pack="Comfort Starter" aria-pressed="false"><span>Comfort Starter<small>From $300</small></span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></button><button data-pack="Security First" aria-pressed="false"><span>Security First<small>From $450</small></span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></button><button data-pack="Whole Home" aria-pressed="false"><span>Whole Home<small>Custom quote</small></span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></button></div>
+    <p class="note">Hardware is extra, charged at cost.</p>
+    <details class="group" open><summary>Lighting & comfort<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><label><input type="checkbox" value="Motion lighting"><span>Motion lighting<small>Lights on when you walk in.</small></span></label><label><input type="checkbox" value="Smart switches"><span>Smart switches<small>Simple control on the wall.</small></span></label><label><input type="checkbox" value="AC control"><span>AC control<small>Cool before you get home.</small></span></label><label><input type="checkbox" value="Smart lighting"><span>Smart lighting<small>Set the right lighting from your phone or with a scene.</small></span></label><label><input type="checkbox" value="Strip lighting"><span>Strip lighting<small>Add soft accent lighting under cabinets or behind a TV.</small></span></label><label><input type="checkbox" value="Automatic blinds"><span>Automatic blinds<small>Open or close compatible blinds by voice or on a schedule.</small></span></label><label><input type="checkbox" value="Smart fan control"><span>Smart fan control<small>Control compatible fans from your phone or a routine.</small></span></label></details>
+<details class="group" ><summary>Access & security<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><label><input type="checkbox" value="Smart door lock"><span>Smart door lock<small>Let yourself in, simply.</small></span></label><label><input type="checkbox" value="Doorbell camera"><span>Doorbell camera<small>See who is at the door.</small></span></label><label><input type="checkbox" value="Garage control"><span>Garage control<small>Open with your phone.</small></span></label><label><input type="checkbox" value="Door sensors and alarm"><span>Door sensors and alarm<small>Get an alert when a monitored door opens.</small></span></label><label><input type="checkbox" value="Midnight automation"><span>Midnight automation<small>Schedule compatible doors to lock and the alarm to arm.</small></span></label></details>
+<details class="group" ><summary>Everyday routines<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><label><input type="checkbox" value="Good night routine"><span>Good night routine<small>One tap to settle in.</small></span></label><label><input type="checkbox" value="Movie mode"><span>Movie mode<small>Set the scene for a film.</small></span></label><label><input type="checkbox" value="Robot vacuum"><span>Robot vacuum<small>A cleaner home, on schedule.</small></span></label><label><input type="checkbox" value="Laundry notification"><span>Laundry notification<small>Know when the wash is done.</small></span></label><label><input type="checkbox" value="Voice control"><span>Voice control<small>Control compatible lights, blinds and other devices by voice.</small></span></label><label><input type="checkbox" value="Custom automations"><span>Custom automations<small>Connect multiple devices into a routine that suits your home.</small></span></label></details>
+  </div>
+  <div class="panel-foot" id="planFoot"><span id="total" aria-live="polite"></span><button data-quote class="pill ink">Get a free quote</button></div>
+  <div class="panel-scroll" id="contact" hidden>
+    <p>Tell us a little about your home to start your free consultation.</p>
+    <div class="basket"><button class="under" data-plan>Edit plan</button><h3>Your selections</h3><div class="chips"></div></div>
+    <form action="https://formspree.io/f/xjgqbbdq" method="post" id="quote-form">
+      <input type="hidden" name="_subject" value="New Aussie Smart Home enquiry — Cairns">
+      <input type="hidden" name="selected_features"><input type="hidden" name="selected_package">
+      <label hidden>Leave blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      <label class="full">Full name *<input name="name" autocomplete="name" maxlength="120" required pattern=".*\S.*"></label>
+      <label>Phone *<input name="phone" type="tel" autocomplete="tel" maxlength="40" required pattern=".*[0-9].*" minlength="8"></label>
+      <label>Email *<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+      <label>Suburb<input name="suburb" autocomplete="address-level2" maxlength="120"></label>
+      <label>Property type<span class="select"><select id="property" name="property"><option value="Not specified">Select an option</option><option>Existing home</option><option>New build / renovation</option><option>Rental property</option><option>Not sure yet</option></select><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></span></label>
+      <label class="full">What would you like your home to do?<textarea name="message" rows="3" maxlength="4000"></textarea></label>
+      <div class="full note">* Required. Formspree processes your details so we can respond to your enquiry.</div>
+      <button class="pill ink full" type="submit">Request my free quote</button>
+      <div class="full" role="status" id="feedback" tabindex="-1" hidden></div>
+    </form>
+  </div>
+  <div id="success" class="panel-scroll" hidden><p>Thanks for your enquiry. We’ll be in touch to discuss your home and the next steps.</p><button data-close class="pill ink">Done</button></div>
+ </div>
+</dialog>
+<div id="toast" role="status"></div>
 </body>
 </html>
